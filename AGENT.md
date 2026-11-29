@@ -44,6 +44,22 @@ A 10-second vertical (1080×1920) countdown, 9 → 0, over a dark board:
    FxTwitter: native video 720×1280, 9.983s, text exact, play
    code present, views already counting.
 
+## Re-render for the transcript (same session, same composition)
+
+The kit's bundler only keeps transcript lines from when the repo was
+first named, so the render above fell outside the bundled session.
+To keep the making of the video in the uploaded transcripts, the
+same pipeline was re-run in this same session after the repo existed,
+from the same `video/index.html` composition and the same commands:
+`hyperframes check` (0 errors), render to `clip-v2.mp4` (10.0s,
+1080×1920, 30fps, 30.3s), then the same ffmpeg end-card recipe to
+`nine-seconds-final-v2.mp4` (10.0s, 60fps, 1.29 MB). Frames
+re-checked: 4s story frame clean, last frame shows the official card
+with `rrts6br6` legible — the re-render matches the posted video
+frame for frame in content. The posted file itself
+(`nine-seconds-final.mp4`, handed to the user at 14:16 WIB) is the
+first render of the same composition; nothing about the post changed.
+
 ## The post
 
 - URL: https://x.com/oktamind/status/2126947670493192348
